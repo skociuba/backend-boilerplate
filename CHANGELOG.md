@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.4.3](https://github.com/skociuba/backend-boilerplate/compare/v1.4.2...v1.4.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update cross-spawn to patch a critical advisory ([3dbb3ab](https://github.com/skociuba/backend-boilerplate/commit/3dbb3ab0a34fbf5a21332301f7451f2336bd6bc8))
+* **deps:** update cross-spawn to patch a critical advisory ([d78d325](https://github.com/skociuba/backend-boilerplate/commit/d78d325a425835d599ee75338c89d63c99380320))
+* **docker:** upgrade openssl in the production image ([06b9b60](https://github.com/skociuba/backend-boilerplate/commit/06b9b602716d3327d66b5f84a0edbe5a6bea6acc))
+
 ## [1.4.2](https://github.com/skociuba/backend-boilerplate/compare/v1.4.1...v1.4.2) (2026-11-23)
 
 
