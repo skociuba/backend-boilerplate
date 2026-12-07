@@ -34,6 +34,12 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+    # Port tylko na 127.0.0.1: na serwerze z bazą łączy się DBeaver przez
+    # tunel SSH, a z internetu port nie istnieje (Docker omija ufw, więc
+    # samo "5433:5432" wystawiłoby bazę na świat). 5433, nie 5432, bo na
+    # laptopach często działa już lokalny Postgres na 5432.
+    ports:
+      - "127.0.0.1:5433:5432"
 
   app:
     # ${IMAGE_TAG:-latest} — deploy (.github/workflows/deploy.yml) i
