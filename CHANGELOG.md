@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.0](https://github.com/skociuba/backend-boilerplate/compare/v1.4.3...v1.5.0) (2026-12-07)
+
+
+### Features
+
+* **db:** publish postgres on localhost for ssh tunnel access ([9700ce3](https://github.com/skociuba/backend-boilerplate/commit/9700ce3fd24c7ca1efeec91b3d5b4ff5b197b728))
+* **db:** publish postgres on localhost for ssh tunnel access ([d6cd839](https://github.com/skociuba/backend-boilerplate/commit/d6cd839278faabdd4368db1ced025d425cb2aa82))
+
 ## [1.4.3](https://github.com/skociuba/backend-boilerplate/compare/v1.4.2...v1.4.3) (2026-12-01)
 
 
